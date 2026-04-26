@@ -196,13 +196,15 @@ body {
   opacity: 0;
   transition: opacity 240ms ease;
 }
-.spinner svg { width: 18px; height: 18px; display: block; margin: 2px auto 0; }
+.spinner svg {
+  width: 18px; height: 18px; display: block; margin: 2px auto 0;
+  animation: spin 1.1s linear infinite;
+  transform-origin: center;
+}
 .spinner circle { stroke: var(--accent-amber); stroke-width: 1.5; fill: none; }
 .spinner .arc {
   stroke-dasharray: 40 60;
   stroke-linecap: round;
-  transform-origin: 50% 50%;
-  animation: spin 1.1s linear infinite;
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 
